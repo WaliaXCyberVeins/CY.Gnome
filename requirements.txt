@@ -1,0 +1,23 @@
+# ================================
+# CY.Scanner / CY.Gnome Requirements
+# ================================
+# Core scanner + GUI do NOT require third-party Python libraries.
+# Everything used is from the Python Standard Library.
+#
+# These optional packages are recommended so the scanner
+# can run Python security checks and dependency audits.
+# They are safe to install in virtual environments.
+
+# ---- Python Static Analysis ----
+bandit
+
+# ---- Python Dependency Vulnerability Scanner ----
+pip-audit
+
+# ---- Security Tools (Not Python packages — CLI tools) ----
+# trivy  # Install via Homebrew: brew install trivy
+# git    # Install via Homebrew: brew install git
+
+# ---- GUI libraries ----
+# Tkinter is built-in on macOS if Python installed via Homebrew
+# No need to include in requirements.txt
